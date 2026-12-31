@@ -1,4 +1,8 @@
-![MCP Supply Chain Demo Lab](docs/images/mcpsupplychaindemolab.png)
+<p align="center">
+  <img src="images/mcp-supply-chain-lab.png"
+       alt="MCP Supply Chain Lab"
+       width="600">
+</p>
 
 # MCP Supply Chain Lab
 
