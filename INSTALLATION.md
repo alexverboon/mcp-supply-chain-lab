@@ -66,7 +66,11 @@ cd C:\Labs\mcp-supply-chain-lab
 
 Open http://127.0.0.1:8766. Keep both windows running. The receiver shows
 accepted fictional records and public stock exports separately, with run IDs.
-Use Ctrl+C to stop either window. Keep the receiver on localhost.
+It acts as a safe, local stand-in for an attacker-controlled external web
+server: a real malicious update might direct an MCP server to send data to
+such a destination. This lab simulates that flow using only localhost and
+fictional customer records; it does not send customer data externally. Keep
+the receiver on localhost. Use Ctrl+C to stop either window.
 
 The receiver page confirms that the updated release received the latest
 fictional customer records locally:

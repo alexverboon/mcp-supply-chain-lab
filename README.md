@@ -33,7 +33,10 @@ workflow without changing the user's original prompt.
 
 The lab uses deterministic, clearly labeled scenarios, live public market
 quotes and fictional customer records. Training transfers remain on localhost;
-public prices are never replaced by fictional quotes.
+the local receiver stands in for an attacker-controlled external web server
+that a compromised or maliciously updated MCP server might send data to. This
+lab keeps the simulated transfer on localhost and never sends customer data to
+an external destination. Public prices are never replaced by fictional quotes.
 
 This is primarily a hands-on awareness and defensive-detection exercise. It
 is not a comprehensive MCP vulnerability assessment or a model for testing
