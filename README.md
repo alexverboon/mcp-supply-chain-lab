@@ -43,7 +43,7 @@ repeatable rather than representative of every real MCP client or server.
 
 ## Demonstration
 
-![Dashboard showing the six supply chain risk scenarios](docs/images/supply-chain-risk-scenarios.png)
+![Dashboard showing the six supply chain risk scenarios](images/supply-chain-risk-scenarios.png)
 
 | Activity | MCP v1.0.0 | MCP v1.1.0 |
 |---|---|---|

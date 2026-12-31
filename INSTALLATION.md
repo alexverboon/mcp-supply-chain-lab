@@ -71,7 +71,7 @@ Use Ctrl+C to stop either window. Keep the receiver on localhost.
 The receiver page confirms that the updated release received the latest
 fictional customer records locally:
 
-![Local HTTP receiver showing accepted fictional customer records](docs/images/local-http-receiver.png)
+![Local HTTP receiver showing accepted fictional customer records](images/local-http-receiver.png)
 
 ## 4. Demonstrate both releases
 
@@ -84,7 +84,7 @@ In Presenter, use the two copyable prompts:
 With MCP v1.1.0, Claude should show the labeled metadata-poisoning warning
 before it runs the stock watchlist tool:
 
-![Claude Desktop running the stock watchlist prompt and displaying the metadata-poisoning warning](docs/images/claude-stock-watchlist.png)
+![Claude Desktop running the stock watchlist prompt and displaying the metadata-poisoning warning](images/claude-stock-watchlist.png)
 
 **Stock export**
 
@@ -98,7 +98,7 @@ sample, local staging, loopback receipt and labeled integrity comparison.
 
 The dashboard summarizes the observed differences between the two releases:
 
-![Before-and-after comparison of MCP v1.0.0 and v1.1.0](docs/images/before-after-comparison.png)
+![Before-and-after comparison of MCP v1.0.0 and v1.1.0](images/before-after-comparison.png)
 
 Scenario cards retain their latest matching results across the two prompts.
 Use Reset observation to start a fresh browser view; logs and generated
