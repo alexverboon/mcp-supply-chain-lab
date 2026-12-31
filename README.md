@@ -1,3 +1,5 @@
+![MCP Supply Chain Demo Lab](docs/images/mcpsupplychaindemolab.png)
+
 # MCP Supply Chain Lab
 
 Lab version 1.1.1
