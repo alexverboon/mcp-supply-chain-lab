@@ -56,7 +56,7 @@ replaced by fictional quotes.
 ## Getting started
 
 1. Follow [INSTALLATION.md](INSTALLATION.md).
-2. Open the [dashboard](http://127.0.0.1:8765) and [receiver](http://127.0.0.1:8766).
+2. Open the lab at `http://127.0.0.1:8765` and the receiver at `http://127.0.0.1:8766`.
 3. Run both copyable Presenter prompts with MCP v1.0.0.
 4. Switch to v1.1.0 and repeat both prompts.
 

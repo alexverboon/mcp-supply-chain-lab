@@ -46,7 +46,7 @@ In Settings > Developer > Edit Config, merge the following entry into
 Restart Claude Desktop. JSON configuration examples for both releases
 are included.
 
-## 3. Start the dashboard and receiver
+## 3. Start the lab and receiver
 
 PowerShell window 1:
 
