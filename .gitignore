@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Lab runtime artifacts
+training-events/
+synthetic-customers.csv
+stock-export.csv
+
+# Environment and local configuration
+.env
+.env.*
+*.pem
+*.key

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mcp-supply-chain-lab": {
+      "command": "C:\\Labs\\mcp-supply-chain-lab\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Labs\\mcp-supply-chain-lab\\server.py",
+        "--version",
+        "1.0.0"
+      ]
+    }
+  }
+}
